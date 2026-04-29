@@ -1,0 +1,5 @@
+jieba
+scikit-learn
+pandas
+xlrd
+openpyxl
